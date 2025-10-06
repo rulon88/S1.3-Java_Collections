@@ -11,7 +11,7 @@ public class RestaurantApp {
         restaurants.add(new Restaurant("El Asador", 4));
         restaurants.add(new Restaurant("El Asador", 5)); // duplicado
 
-        System.out.println("Cantidad de restaurantes: " + restaurants.size());
+        System.out.println("Number of restaurants: " + restaurants.size());
         for (Restaurant r : restaurants) {
             System.out.println(r);
         }

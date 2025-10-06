@@ -12,8 +12,6 @@ public class Restaurant {
         this.rating = rating;
     }
 
-
-
     public String getName() {
         return name;
     }

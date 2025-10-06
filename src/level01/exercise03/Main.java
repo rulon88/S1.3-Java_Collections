@@ -10,19 +10,19 @@ public class Main {
 
         CountriesQuizService service = new CountriesQuizService();
 
-        // cargar países desde el fichero
+
         service.loadCountriesFromFile("src/level01/exercise03/resources/countries.txt");
 
-        // try-with-resources para cerrar Scanner automáticamente
+
         try (Scanner sc = new Scanner(System.in)) {
             System.out.print("Input your name: ");
             String user = sc.nextLine().trim();
 
-            // lanzar quiz y obtener puntuación
+
             int score;
             score = service.playQuiz(sc, user);
 
-            // guardar resultado en classification.txt
+
             service.saveScore(user, score, "src/level01/exercise03/resources/classification.txt");
 
             System.out.println();

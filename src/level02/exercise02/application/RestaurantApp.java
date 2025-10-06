@@ -26,7 +26,6 @@ public class RestaurantApp {
 
         Restaurant r1 = new Restaurant("El Asador", 5);
         int codigo = r1.hashCode();
-        System.out.println("Es como una dirección matemática que Java usa para " +
-                "organizar la info como HashSet o HashMap."+codigo);
+
     }
 }

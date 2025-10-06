@@ -9,7 +9,6 @@ import java.util.Set;
 
     public class Main {
         public static void main(String[] args) {
-            // Motor de arranque → delega en RestaurantApp
             new RestaurantApp().run();
         }
     }

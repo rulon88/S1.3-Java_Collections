@@ -8,7 +8,7 @@ public class Main {
 
         CountriesQuizService service = new CountriesQuizService();
 
-        // Load countries as Country objects
+
         service.loadCountriesFromFile("src/level01/exercise03/resources/countries.txt");
 
         try (Scanner sc = new Scanner(System.in)) {
@@ -17,10 +17,10 @@ public class Main {
 
             int score = service.playQuiz(sc, user);
 
-// Mostrar resultado en consola
+
             System.out.println("\n" + user + ", your final score is: " + score);
 
-// Guardar en archivo
+
             service.saveScore(user, score, "src/level01/exercise03/resources/classification.txt");
             System.out.println();
             System.out.println("Thank you for playing!");
