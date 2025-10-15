@@ -1,6 +1,5 @@
-package level01.exercise03_oop.model;
+package level01.exercise03.model;
 
-import level01.exercise03_oop.model.Country;
 public class Country {
     private  String name;
     private String capital;

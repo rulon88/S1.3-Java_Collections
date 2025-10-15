@@ -1,6 +1,6 @@
-package level01.exercise01;
+package level01.exercise01.application;
 
-import level01.exercise01.application.MonthService;
+import level01.exercise01.service.MonthService;
 import level01.exercise01.model.Month;
 
 import java.util.List;

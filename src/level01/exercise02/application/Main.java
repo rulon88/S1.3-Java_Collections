@@ -1,14 +1,14 @@
-package level01.exercise02;
+package level01.exercise02.application;
 
-import level01.exercise02.application.BankTurnService;
-import level01.exercise02.model.TurnService;
+import level01.exercise02.service.BankTurnService;
+import level01.exercise02.model.BankTurn;
 
 import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
 
-        TurnService bankService = new BankTurnService();
+        BankTurn bankService = new BankTurnService();
         bankService.createTurns();
 
         List<Integer> turns = bankService.getTurns();

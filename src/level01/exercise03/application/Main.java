@@ -1,5 +1,5 @@
-package level01.exercise03_oop;
-import level01.exercise03_oop.application.CountriesQuizService;
+package level01.exercise03.application;
+import level01.exercise03.service.CountriesQuizService;
 
 import java.util.Scanner;
 
@@ -17,10 +17,7 @@ public class Main {
 
             int score = service.playQuiz(sc, user);
 
-
             System.out.println("\n" + user + ", your final score is: " + score);
-
-
             service.saveScore(user, score, "src/level01/exercise03/resources/classification.txt");
             System.out.println();
             System.out.println("Thank you for playing!");

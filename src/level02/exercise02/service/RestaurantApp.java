@@ -1,4 +1,4 @@
-package level02.exercise02.application;
+package level02.exercise02.service;
 
 import level02.exercise02.model.Restaurant;
 import java.util.Comparator;
@@ -10,14 +10,14 @@ public class RestaurantApp {
 
     public void run() {
         Comparator<Restaurant> comparator = Comparator
-                .comparing(Restaurant::getName)                // primero por nombre (ascendente)
+                .comparing(Restaurant::getName)
                 .thenComparing(Comparator.comparingInt(Restaurant::getRating).reversed()); //
 
         Set<Restaurant> restaurants = new TreeSet<>(comparator);
 
         restaurants.add(new Restaurant("El Asador", 5));
         restaurants.add(new Restaurant("El Asador", 4));
-        restaurants.add(new Restaurant("La Parrilla",5)); // duplicado
+        restaurants.add(new Restaurant("La Parrilla",5));
 
 
         for (Restaurant r : restaurants) {

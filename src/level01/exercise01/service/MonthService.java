@@ -1,4 +1,4 @@
-package level01.exercise01.application;
+package level01.exercise01.service;
 
 import level01.exercise01.model.Month;
 

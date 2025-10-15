@@ -1,13 +1,13 @@
-package level01.exercise02.application;
+package level01.exercise02.service;
 
-import level01.exercise02.model.TurnService;
+import level01.exercise02.model.BankTurn;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.ListIterator;
 import java.util.Scanner;
 
-public class BankTurnService implements TurnService {
+public class BankTurnService implements BankTurn {
 
     private List<Integer> turns;
 
@@ -22,7 +22,7 @@ public class BankTurnService implements TurnService {
         int n = sc.nextInt();
 
         for (int i = 1; i <= n; i++) {
-            turns.add(i); // agrega números consecutivos
+            turns.add(i);
         }
     }
 
